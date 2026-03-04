@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/agi-decision-room/static/css/main.4ad34883.css",
+    "main.js": "/agi-decision-room/static/js/main.c27c43a0.js",
+    "index.html": "/agi-decision-room/index.html",
+    "main.4ad34883.css.map": "/agi-decision-room/static/css/main.4ad34883.css.map",
+    "main.c27c43a0.js.map": "/agi-decision-room/static/js/main.c27c43a0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4ad34883.css",
+    "static/js/main.c27c43a0.js"
+  ]
+}
